@@ -1,0 +1,62 @@
+%PDF-1.4
+%Portfolio resume
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2232 >>
+stream
+BT /F2 26 Tf 52 746 Td (Kanhaiya Gawade) Tj ET
+BT /F2 12 Tf 52 712 Td (QA Automation Engineer | SDET) Tj ET
+BT /F1 10 Tf 52 693 Td (A Developer at Heart, A Tester by Profession, An Innovator by Passion.) Tj ET
+BT /F2 12 Tf 52 676 Td (PROFILE) Tj ET
+BT /F1 10 Tf 52 656 Td (QA Automation Engineer | SDET | BFSI Quality Engineering | AI & LLM Testing \(exploring\)) Tj ET
+BT /F1 10 Tf 52 642 Td (I started with a development mindset and moved into quality engineering, combining both.) Tj ET
+BT /F2 12 Tf 52 622 Td (PROFESSIONAL EXPERIENCE) Tj ET
+BT /F2 10 Tf 52 602 Td (Wipro Technologies | QA Automation Engineer | SDET) Tj ET
+BT /F1 10 Tf 52 587 Td (March 2023 - Present) Tj ET
+BT /F1 10 Tf 52 573 Td (Client: A UK premium finance provider) Tj ET
+BT /F1 10 Tf 52 559 Td (Domain: UK Banking and Financial Services \(BFSI\)) Tj ET
+BT /F1 9.5 Tf 52 542 Td (- UI automation with Selenium WebDriver and Java) Tj ET
+BT /F1 9.5 Tf 52 529 Td (- API automation and validation with Playwright API, Postman and ReadyAPI) Tj ET
+BT /F1 9.5 Tf 52 516 Td (- Enterprise automation with Tricentis Tosca; framework development and maintenance) Tj ET
+BT /F1 9.5 Tf 52 503 Td (- Automation pack preparation and execution; functional, regression, integration and system testing) Tj ET
+BT /F1 9.5 Tf 52 490 Td (- Loan creation, applicant onboarding and premium finance workflows) Tj ET
+BT /F1 9.5 Tf 52 477 Td (- Individual, partnership, LLP and limited company applicant scenarios) Tj ET
+BT /F1 9.5 Tf 52 464 Td (- AML and maker-checker workflow validation) Tj ET
+BT /F1 9.5 Tf 52 451 Td (- Test management with qTest and ALM Octane; SQL and database validation) Tj ET
+BT /F1 9.5 Tf 52 438 Td (- Agile/Scrum, sprint activities and defect management) Tj ET
+BT /F1 9.5 Tf 52 425 Td (- Exploring modern automation architecture and AI/LLM quality engineering) Tj ET
+BT /F2 12 Tf 52 406 Td (SKILLS) Tj ET
+BT /F1 9.5 Tf 52 388 Td (Selenium, Java, TestNG, Cucumber/BDD, Page Object Model, Tosca, Playwright, REST Assured,) Tj ET
+BT /F1 9.5 Tf 52 375 Td (Postman, ReadyAPI, JavaScript, TypeScript, SQL, Oracle, Jenkins, Maven, Git, GitHub, qTest, ALM Octane) Tj ET
+BT /F2 12 Tf 52 358 Td (LEARNING) Tj ET
+BT /F1 9.5 Tf 52 340 Td (Python, AI/LLM testing) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000027 00000 n 
+0000000076 00000 n 
+0000000133 00000 n 
+0000000269 00000 n 
+0000000339 00000 n 
+0000000414 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2697
+%%EOF
