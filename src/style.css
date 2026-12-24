@@ -1164,6 +1164,7 @@ h2,
   }
 
   .hero-copy {
+    grid-row: 2;
     padding: 0;
   }
 
@@ -1186,6 +1187,7 @@ h2,
 
   .hero-portrait {
     width: min(100%, 370px);
+    grid-row: 1;
     justify-self: center;
     padding: 10px 5px;
   }
