@@ -31,7 +31,7 @@ onUnmounted(() => window.removeEventListener('keydown', handleEscape))
   <header class="site-header">
     <nav class="nav shell" aria-label="Main navigation">
       <a class="wordmark" href="#home" aria-label="Kanhaiya Gawade, home" @click="closeMenu">
-        KG<span>.</span>
+        <img :src="`${assetBase}site-logo.jpg`" alt="" />
       </a>
       <button
         class="menu-toggle"
@@ -80,7 +80,7 @@ onUnmounted(() => window.removeEventListener('keydown', handleEscape))
       <div class="hero-portrait" aria-label="Portrait of Kanhaiya Gawade">
         <div class="portrait-disc">
           <img
-            :src="`${assetBase}profile.jpg`"
+            :src="`${assetBase}profile.png`"
             alt="Kanhaiya Gawade smiling"
             fetchpriority="high"
           />
@@ -312,7 +312,9 @@ onUnmounted(() => window.removeEventListener('keydown', handleEscape))
         </div>
       </div>
       <footer class="footer shell">
-        <a class="wordmark footer-mark" href="#home" aria-label="Back to top">KG<span>.</span></a>
+        <a class="wordmark footer-mark" href="#home" aria-label="Back to top">
+          <img :src="`${assetBase}site-logo.jpg`" alt="" />
+        </a>
         <p>Made with care by {{ profile.name }}.</p>
         <a class="back-to-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
       </footer>

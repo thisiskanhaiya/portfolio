@@ -1,62 +1,438 @@
 %PDF-1.4
-%Portfolio resume
+%‚„œ”
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Kanhaiya Gawade)
+/CreationDate (D\07220261224165519\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261224165519\05300\04700\047)
+/Subject (Software Development Engineer in Test resume)
+/Title (Kanhaiya Gawade \055 SDET and QA Automation Engineer)
+/Trapped (\057False)
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 12 0 R ]
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R ]
+/Contents 8 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 9 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (tel\072\053917218174567)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 135.8178 752.0157 199.1034 763.0157 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 2232 >>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (mailto\072mgawade7878\100gmail\056com)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 215.2986 752.0157 317.1906 763.0157 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057thisiskanhaiya)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 48.18898 737.8425 137.4912 747.8425 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/Length 7174
+>>
 stream
-BT /F2 26 Tf 52 746 Td (Kanhaiya Gawade) Tj ET
-BT /F2 12 Tf 52 712 Td (QA Automation Engineer | SDET) Tj ET
-BT /F1 10 Tf 52 693 Td (A Developer at Heart, A Tester by Profession, An Innovator by Passion.) Tj ET
-BT /F2 12 Tf 52 676 Td (PROFILE) Tj ET
-BT /F1 10 Tf 52 656 Td (QA Automation Engineer | SDET | BFSI Quality Engineering | AI & LLM Testing \(exploring\)) Tj ET
-BT /F1 10 Tf 52 642 Td (I started with a development mindset and moved into quality engineering, combining both.) Tj ET
-BT /F2 12 Tf 52 622 Td (PROFESSIONAL EXPERIENCE) Tj ET
-BT /F2 10 Tf 52 602 Td (Wipro Technologies | QA Automation Engineer | SDET) Tj ET
-BT /F1 10 Tf 52 587 Td (March 2023 - Present) Tj ET
-BT /F1 10 Tf 52 573 Td (Client: A UK premium finance provider) Tj ET
-BT /F1 10 Tf 52 559 Td (Domain: UK Banking and Financial Services \(BFSI\)) Tj ET
-BT /F1 9.5 Tf 52 542 Td (- UI automation with Selenium WebDriver and Java) Tj ET
-BT /F1 9.5 Tf 52 529 Td (- API automation and validation with Playwright API, Postman and ReadyAPI) Tj ET
-BT /F1 9.5 Tf 52 516 Td (- Enterprise automation with Tricentis Tosca; framework development and maintenance) Tj ET
-BT /F1 9.5 Tf 52 503 Td (- Automation pack preparation and execution; functional, regression, integration and system testing) Tj ET
-BT /F1 9.5 Tf 52 490 Td (- Loan creation, applicant onboarding and premium finance workflows) Tj ET
-BT /F1 9.5 Tf 52 477 Td (- Individual, partnership, LLP and limited company applicant scenarios) Tj ET
-BT /F1 9.5 Tf 52 464 Td (- AML and maker-checker workflow validation) Tj ET
-BT /F1 9.5 Tf 52 451 Td (- Test management with qTest and ALM Octane; SQL and database validation) Tj ET
-BT /F1 9.5 Tf 52 438 Td (- Agile/Scrum, sprint activities and defect management) Tj ET
-BT /F1 9.5 Tf 52 425 Td (- Exploring modern automation architecture and AI/LLM quality engineering) Tj ET
-BT /F2 12 Tf 52 406 Td (SKILLS) Tj ET
-BT /F1 9.5 Tf 52 388 Td (Selenium, Java, TestNG, Cucumber/BDD, Page Object Model, Tosca, Playwright, REST Assured,) Tj ET
-BT /F1 9.5 Tf 52 375 Td (Postman, ReadyAPI, JavaScript, TypeScript, SQL, Oracle, Jenkins, Maven, Git, GitHub, qTest, ALM Octane) Tj ET
-BT /F2 12 Tf 52 358 Td (LEARNING) Tj ET
-BT /F1 9.5 Tf 52 340 Td (Python, AI/LLM testing) Tj ET
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.090196 .101961 .239216 rg
+n 0 731.3386 595.2756 110.5512 re f*
+1 1 1 rg
+BT /F2 24 Tf 28.8 TL ET
+BT 1 0 0 1 48.18898 796.5354 Tm (KANHAIYA GAWADE) Tj T* ET
+.72549 .788235 1 rg
+BT /F2 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 48.18898 776.6929 Tm (SDET  |  QA AUTOMATION ENGINEER  |  AI AUTOMATION TESTING) Tj T* ET
+1 1 1 rg
+BT /F1 8.4 Tf 10.08 TL ET
+BT 1 0 0 1 48.18898 754.0157 Tm (Pune, Maharashtra   |   +91 7218174567   |   mgawade7878@gmail.com) Tj T* ET
+.839216 .870588 .976471 rg
+BT /F1 7.8 Tf 9.36 TL ET
+BT 1 0 0 1 48.18898 739.8425 Tm (github.com/thisiskanhaiya) Tj T* ET
+.87451 .882353 .913725 RG
+.45 w
+n 48.18898 34.01575 m 547.0866 34.01575 l S
+.384314 .392157 .466667 rg
+BT /F1 7.2 Tf 8.64 TL ET
+BT 1 0 0 1 48.18898 21.25984 Tm (Kanhaiya Gawade  |  SDET / QA Automation Engineer) Tj T* ET
+BT 1 0 0 1 503.0658 21.25984 Tm (PAGE 1 OF 2) Tj T* ET
+Q
+q
+1 0 0 1 48.18898 708.8346 cm
+q
+.090196 .101961 .239216 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 704.0346 cm
+q
+.8 w
+1 J
+.87451 .882353 .913725 RG
+n 0 0 m 498.8976 0 l S
+Q
+Q
+q
+1 0 0 1 48.18898 634.0346 cm
+q
+BT 1 0 0 1 0 55.9 Tm 13 TL /F1 9.1 Tf .14902 .156863 .243137 rg (SDET / QA Automation Engineer with ) Tj /F2 9.1 Tf (4.0 years of experience) Tj /F1 9.1 Tf ( in software testing, including hands-on automation for) Tj T* (banking and financial services applications. Experienced in building and maintaining Selenium WebDriver frameworks using) Tj T* -0.018248 Tw (Java, TestNG, BDD/Cucumber and Page Object Model, alongside REST API testing with Postman and ReadyAPI. Skilled in) Tj T* 0 Tw (functional, SIT, regression and end-to-end testing, SQL database validation and Jenkins-based test execution. Exploring) Tj T* (Generative AI-assisted test design and agentic testing workflows; currently expanding skills in Playwright.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 613.0346 cm
+q
+.090196 .101961 .239216 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 608.2346 cm
+q
+.8 w
+1 J
+.87451 .882353 .913725 RG
+n 0 0 m 498.8976 0 l S
+Q
+Q
+q
+1 0 0 1 48.18898 579.2346 cm
+q
+BT 1 0 0 1 0 15.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (UI Automation:) Tj /F1 8.8 Tf ( Selenium WebDriver, Java, TestNG, BDD/Cucumber, Page Object Model \(POM\), Hybrid Framework;) Tj T* (Playwright \(learning\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 565.2346 cm
+q
+BT 1 0 0 1 0 3.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (API Testing:) Tj /F1 8.8 Tf ( Postman, ReadyAPI, REST Assured, REST API testing and automation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 539.2346 cm
+q
+BT 1 0 0 1 0 15.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (AI / GenAI:) Tj /F1 8.8 Tf ( LLM-assisted test design, prompt engineering for QA, requirement-to-test conversion, AI-assisted scenario) Tj T* (generation, RAG) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 525.2346 cm
+q
+BT 1 0 0 1 0 3.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (Agentic AI Exposure:) Tj /F1 8.8 Tf ( LangChain, LangGraph, agent-based test workflow exploration) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 511.2346 cm
+q
+BT 1 0 0 1 0 3.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (Programming & Database:) Tj /F1 8.8 Tf ( Java, Python, SQL, Oracle Database) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 497.2346 cm
+q
+BT 1 0 0 1 0 3.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (CI/CD & Test Tools:) Tj /F1 8.8 Tf ( Maven, Git, Jenkins, Jira, qTest, Octane) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 471.2346 cm
+q
+BT 1 0 0 1 0 15.2 Tm 12 TL /F2 8.8 Tf .14902 .156863 .243137 rg (Testing & Delivery:) Tj /F1 8.8 Tf ( Functional, SIT, integration, regression, smoke, sanity, end-to-end, hotfix validation; Agile/Scrum, defect) Tj T* (triage, release validation, POC development) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 450.2346 cm
+q
+.090196 .101961 .239216 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (PROFESSIONAL EXPERIENCE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 445.4346 cm
+q
+.8 w
+1 J
+.87451 .882353 .913725 RG
+n 0 0 m 498.8976 0 l S
+Q
+Q
+q
+1 0 0 1 48.18898 427.9346 cm
+q
+BT 1 0 0 1 0 3 Tm 12.5 TL /F2 9.5 Tf .090196 .101961 .239216 rg (WIPRO ) Tj /F1 9.5 Tf .192157 .341176 .784314 rg (| SDET / QA AUTOMATION ENGINEER) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 415.9346 cm
+q
+BT 1 0 0 1 0 2.5 Tm 11 TL /F1 8.5 Tf .384314 .392157 .466667 rg (March 2023 \226 Present | Banking & Financial Services) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 387.7346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 15.4 Tm /F1 8.8 Tf 12.1 TL -8 0 Td -0.098184 Tw (- Develop, maintain and execute Selenium WebDriver automation using Java, TestNG, BDD/Cucumber and Page Object Model,) Tj T* 0 Tw 8 0 Td (including in-sprint automation for newly delivered functionality.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 360.7346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 15.4 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Automate and validate REST API scenarios using Postman and ReadyAPI, checking request and response payloads, HTTP) Tj T* 8 0 Td (status codes and business rules alongside UI and database validations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 333.7346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 15.4 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Build proof-of-concept solutions to evaluate automation approaches, including AI-assisted utilities for test scenario generation) Tj T* 8 0 Td (and test case design.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 306.7346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 15.4 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Perform functional, SIT, regression and end-to-end testing across banking and lending workflows, including loan creation, loan) Tj T* 8 0 Td (onboarding, affordability, customer onboarding and renewals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 291.8346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 3.3 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Use SQL queries for backend database validation, verifying records, transaction outcomes and data consistency.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.18898 276.9346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 3.3 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Execute regression suites for features, enhancements, fixes and releases; analyze failures and support defect investigation.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.18898 262.0346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 3.3 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Run and support automation jobs in Jenkins as part of test execution and release workflows.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.18898 235.0346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 15.4 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Collaborate with business analysts and developers during requirement refinement to clarify acceptance criteria and define test) Tj T* 8 0 Td (scenarios.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48.18898 220.1346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 3.3 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Perform impact analysis and focused regression testing for urgent requirements and hotfix releases.) Tj T* 8 0 Td ET
+Q
+Q
+q
+1 0 0 1 48.18898 193.1346 cm
+q
+.14902 .156863 .243137 rg
+BT 1 0 0 1 10 15.4 Tm /F1 8.8 Tf 12.1 TL -8 0 Td (- Log, track and retest defects; prepare Daily Status Reports \(DSRs\), Test Completion Reports \(TCRs\) and regression updates) Tj T* 8 0 Td (to communicate progress, risks and release readiness.) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+9 0 obj
+<<
+/F1 10 0 R
+/F2 11 0 R
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Annots [ 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R ]
+/Contents 18 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 9 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057thisiskanhaiya\057qa\055agent\055hub)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 290.2956 396.3183 317.8572 406.7583 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057qa\055agent\055hub\056vercel\056app\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 324.9564 396.3183 369.4395 406.7583 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057github\056com\057thisiskanhaiya\057FinacleClone)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 341.5386 375.5183 369.1002 385.9583 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057finacleclone\055vert\056vercel\056app\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 376.1994 375.5183 420.6825 385.9583 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057gas\055track\055pro\055flax\056vercel\056app\057manager\057dashboard)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 376.356 354.7183 435.8379 365.1583 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2636
+>>
+stream
+Gb!#]?$##8&q/*0kbg"E$P\)?lomE96]r`%$)FH,C0lRqJ7abbau1f[k/ZAFCh&5,K^:%pmX,u7QMR,Hdk-Oh)ZJ7:TA]k0C]^N,FjLSb4FqA^$RS7):JUmM+e#V!^&pciJ*B3,dl2@R`9]n*A:RIu[re@pYMhEd21t!&h=H")4O#1DM^'"aq'3D_%'KR<?k@\l0)D2JndQq\au>1A=f-';OgE[m&Bhm3mWLW34?8g*S=c]79jG3-3R=Q@?h>]G561*R#Tb@;2o4S?mT+`K>f$AK0YEkP$2rVpeSW)$E-46U0*[']R'PlmVJQD)Fji3aGSlq^a+j7YdU_P;%^Aa_Jd'em9/Ot7Ra5F[+,XXs`54>fbh[0Wg4#o.]aBp,EoI\o&1*'+%,:M+:1uD\Hp_=-f/-qD+U-`%K!*2D"jM=]5X1\,KJCjUWYO=?9VOQ@:@M+7k^rn[T>>3SG)uLrBi2&#'@6AGe0TS"MQD@XA*GHf.6Ln&3UR\3FHGGskJ+g2s"M1!%>HQ_\@_1$:WC]rZY)9VdC.4A*`AiPo`7)e'k%-/mh*li*INs=m0dk/`,<F6,dm`j+LZr4],bufIP?H#,u(,8LEnI>aO5a]YS?=\(?QL]3)+!&7qTZ+;%[^hVGe8:#cJ$l4NBaA@"8:=4*d95Q42F'b;^5oGB*geL=Jn.B>pGdc`"sd>iRMb]hu@Q!ge.=d$X!cXnHupK<L$g^f?Q(39E#_j=k"FhA5Bh5o4@.MXR4(0%$\3h2=(2IR)9"itOse2#7Y"YCke)rYoHlbL[.rdrmhYojZkWjt<o"ra?IU9._U722Ek^lZkI'&j`E#(G+UQ6rF7F^Sa%s6_5KG1uA.c_)3#CMMqk_nl0Ro.97ZZT5lp'\2YMQRJ>&@a?l1h_:&et914QQ)[Jo7=VlfLR@U)n,de[/bIgT\?3Y2T3'nREX+(s+,qfPE6SJMVE_Lb4dSHK3^HB\NC=dPriFseJRUn%r:dH^0_RPE_ORjYI(/kAT>=-9"GetcW#ffp(_m0\=&Q`Wi::l#j3Cf2UgbLM1_3-K("J%8P'=+<<UT9V('u_rj+jG![V@blo4j3[DLag0'fL'<`1ON0%H:eA!k$h6]Ls^fefbVl*E>lr0n#"NPi!(uqd;(#Wp_Dcl>C[t5]BD[?Vc/I,+a#msGArAL9,$+8(gtV[3R!BbY#;J=B5<ki>TIUbb0^W08%Y%]]-"4I\WI)J0'A=jX.VbDb>YnXp/f'6>=e3\>8MkZ67uOp;Ohio4LY$_j_eo(q-EF4AXZ3PpW&J'6sFUQ<r&1=$im%s5#3KRJ-N:<@B%H5qkK)8MiiGs4Pdf'k;D=@kRCh&jReleBH\8]0GYEo,&[9YX-PrM%shC5X#_R8K_Lp4:KTSPdQ!e7IbX_2HDsj)fWqc"6U\CpF6FEGQ$O7d=:,^J/Dpo*?3n8SU:YQ$Y(@IA/Am>VF\;kK&f5r-`1^CJh^O=ipgX;DrI'4o_h&cU]2o`b6)0r?[J)Rt/;74'cpdKVH('DfW<!6%Z;"eWkcU*J;^]"_;TS(0&X/_B7bs:e.9X'V68Y#;24cGS3tG=67nA''pS`XBjSXkWSnU?#amQ<H^C0!?AT`r_gSTaSr``es-soIj=>&Wn"JmZud&P8%R8>S?B[D#3e^:%=bKW_YnP9Ha>FJHhkZKRU5-!EaO<#SV,\rcl5^GXtbO1CGP%gn1RFde:lZntihpfGE^.\A7;KCSlb$:l=Y9utM[-d"]ZJ7T]_jXaq6]nfF%a14d$-'!Fa%jJ'>4et^AH>$8VC^'3]\e^pZVk3"dAi8mA'V#8jrBMAmJ_`tG\eb8@W>S7MN5&7lb*G.8[W86'ZKsMO4=$ni2*=9L$hO@ol[f+L/H--+$8B/N^a)@KP*AL@gT->8=,T$1Q]J.cTInG,jiSK4"F0<abl!5OVW;Vku`\Sn*p/8H\9`+g$ia(ftW&Ei1b^BG<;BY"D>V9I(=V!is9aLLU\FMB4+nl]>XO\CVF;h)Wp(H)[=uZ@3#H8]8bQDO0WL!ogD_uRl_i?=>@D#qPtueERPK^%8r<\d7^<D+%P,OHI,Sl'_4"N*S2s&l!>c\boqh%kPJlRQf?U_91>k+p+?n;kGf.ajcR!=`]Ta6X+d3gi/EoW6hJN79M<tL1?-l06>)8?\WBh/p<Eb)?B6q-h9,:'drN:?A)DV6?gTX/O7>d63qCPFruV!in`d>ApStQj>Xmt/Ptt@lcMpN]XS6145dLbXjEFb3Nfa9f0lXU48M=#@TtTS^/4JC`.UqK;:g(K]EO5f.#UU77&^BIeP`"[YN3;^F[j/&j/$!EQTR)nf\AoZVO1"]&esMdjTlF,>=ZST:CP[;>_\sGFg\Of2QXBT<8WA[9s*G^aI]mB'?JDdsrhmn6iG(tc=i*5uMoTm]U]#Kb19hM%5HYV:rn\#im$NapSRL&(*41QANY3&3>Bk>?gGpL,o(>otqD"u_>6>q4#J1<99jtV8'M3-lXnS8gJT>?/eY./,OCI+D\dgjj`\GB>lhNlO(G!k=I\7Yhj)si#a*UU(0)9>/"La1rRRC+ki1.o1>Bu;)[<">ls8(u^.GrK4'tAO16"-;,5\G*VWt]^FL_QKSOoIJ]-F[tS:XaP9`UUR<kj5)N-iX?YenY9~>
 endstream
 endobj
 xref
-0 7
+0 19
 0000000000 65535 f 
-0000000027 00000 n 
-0000000076 00000 n 
-0000000133 00000 n 
-0000000269 00000 n 
-0000000339 00000 n 
-0000000414 00000 n 
+0000000015 00000 n 
+0000000402 00000 n 
+0000000468 00000 n 
+0000000517 00000 n 
+0000000746 00000 n 
+0000000921 00000 n 
+0000001110 00000 n 
+0000001310 00000 n 
+0000008536 00000 n 
+0000008579 00000 n 
+0000008687 00000 n 
+0000008800 00000 n 
+0000009048 00000 n 
+0000009271 00000 n 
+0000009480 00000 n 
+0000009697 00000 n 
+0000009908 00000 n 
+0000010145 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/Size 19
+/Root 3 0 R
+/Info 1 0 R
+>>
 startxref
-2697
+12874
 %%EOF
